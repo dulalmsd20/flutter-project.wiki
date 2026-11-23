@@ -1,5 +1,7 @@
 Welcome to the flutter-project wiki!
 
+https://docs.flutter.dev/reference/flutter-cli
+
 https://docs.flutter.dev/resources/courses
 
 https://dart.dev/learn/tutorial
