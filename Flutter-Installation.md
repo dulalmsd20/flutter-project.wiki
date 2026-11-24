@@ -1,1 +1,1 @@
-Step 1: Download Flutter from the [text](https://docs.flutter.dev/install)
+Step 1: Download Flutter from the [link](https://docs.flutter.dev/install)
