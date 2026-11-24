@@ -1,0 +1,1 @@
+To create a new Flutter project, follow the [link] (https://docs.flutter.dev/reference/flutter-cli) 
