@@ -14,3 +14,4 @@ Step 7: Click Ok
 
 Step 8: Open terminal and type flutter --version to verify if flutter is installed
 
+Resources: Follow official [guidelines](https://docs.flutter.dev/install/add-to-path)
